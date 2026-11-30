@@ -1,0 +1,806 @@
+{
+  "@@locale": "en",
+  "appTitle": "Maktro",
+  "retry": "Retry",
+  "loading": "Loading…",
+  "ok": "OK",
+  "cancel": "Cancel",
+  "save": "Save",
+  "close": "Close",
+  "navHome": "Home",
+  "navActivity": "Activity",
+  "navProfile": "Profile",
+  "skip": "Skip",
+  "next": "Next",
+  "onboarding1Title": "Add your device in seconds",
+  "onboarding1Highlight": "in seconds",
+  "onboarding1Body": "Enter the IMEI once and your shop is connected and protected right away.",
+  "onboarding2Title": "Thief caught instantly",
+  "onboarding2Highlight": "instantly",
+  "onboarding2Body": "Your device sounds the alarm and alerts you the moment something is wrong.",
+  "onboarding3Title": "Caught red-handed!",
+  "onboarding3Highlight": "red-handed!",
+  "onboarding3Body": "Thieves, meet Maktro. Sit back and relax while we keep your shop safe.",
+  "welcome": "Welcome",
+  "welcomeTagline": "Protect your shop, anywhere",
+  "signInTitle": "Sign in",
+  "signInHighlight": "in",
+  "signInSubtitle": "Sign in to protect your shops anywhere",
+  "phoneNumber": "Phone number",
+  "phoneHint": "01XXXXXXXXX",
+  "password": "Password",
+  "passwordHint": "Enter your password",
+  "forgotPassword": "Forgot password?",
+  "forgotPasswordBody": "Call our support team on 09612-345678 (every day, 9 AM – 9 PM) and we will reset your password after verifying your phone number.",
+  "signIn": "Sign in",
+  "newHere": "New here?",
+  "createAccount": "Create account",
+  "createAccountHighlight": "account",
+  "createAccountSubtitle": "Sign up once. Your devices appear here automatically.",
+  "fullName": "Full name",
+  "fullNameHint": "Your full name",
+  "email": "Email",
+  "emailHint": "you@example.com",
+  "createPasswordHint": "Create a password",
+  "confirmPassword": "Confirm password",
+  "confirmPasswordHint": "Repeat your password",
+  "showPassword": "Show password",
+  "hidePassword": "Hide password",
+  "termsPrefix": "By continuing you agree to our",
+  "userAgreement": "User Agreement",
+  "and": "and",
+  "privacyPolicy": "Privacy Policy",
+  "termsSuffix": "",
+  "userAgreementBody": "Maktro Shop Security provides alarm devices, monitoring and alerts for your shop. You agree to keep your account details safe, pay the monthly fee for each installed device on time, and use the app only for shops you own or manage. Service is paused when a bill is overdue and resumes as soon as it is paid.",
+  "privacyPolicyBody": "We store your name, phone number, email and the details of your shops and devices to provide the service. Your data is only visible to you and the Maktro support team, is never sold, and you can ask support to delete your account at any time.",
+  "errorRequired": "This field is required",
+  "errorPhoneInvalid": "Enter a valid 11-digit number starting with 01",
+  "errorEmailInvalid": "Enter a valid email address",
+  "errorPasswordShort": "Use at least 6 characters",
+  "errorPasswordMismatch": "Passwords don't match",
+  "errorImeiInvalid": "Enter a valid 15-digit IMEI",
+  "errorFileTooLarge": "The file is larger than 5 MB",
+  "errorFileType": "Only PNG, JPG or PDF files are allowed",
+  "errorInvalidCredentials": "Wrong phone number or password.",
+  "errorAccountExists": "An account with this phone number already exists.",
+  "errorDeviceExists": "This device is already registered.",
+  "greetingMorning": "Good Morning, {name}",
+  "@greetingMorning": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "greetingAfternoon": "Good Afternoon, {name}",
+  "@greetingAfternoon": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "greetingEvening": "Good Evening, {name}",
+  "@greetingEvening": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "shopsProtected": "Your shops are protected",
+  "shopsNeedAttention": "Some devices need attention",
+  "accountLockedSubtitle": "Your account is locked",
+  "addFirstDeviceSubtitle": "Add a device to protect your shop",
+  "addDeviceTooltip": "Add device",
+  "protectionStatus": "Protection status",
+  "allDevicesOnline": "All devices online",
+  "devicesOffline": "{count, plural, =1{1 device offline} other{{count} devices offline}}",
+  "@devicesOffline": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noDevicesYet": "No devices yet",
+  "protectionPaused": "Protection paused",
+  "statDevices": "Devices",
+  "statOnlineNow": "Online now",
+  "statAlertsOn": "Alerts on",
+  "myShops": "My Shops",
+  "shopsCount": "{count, plural, =1{1 shop} other{{count} shops}}",
+  "@shopsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "alertsOn": "Alerts on",
+  "alertsOff": "Alerts off",
+  "deviceOnline": "Device online",
+  "deviceOffline": "Device offline",
+  "lastSeenAt": "Last seen {time}",
+  "@lastSeenAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "emptyShopsTitle": "No shops yet",
+  "emptyShopsBody": "Tap + to add your first device and start protecting your shop.",
+  "paymentDue": "Payment due",
+  "paymentDueMeta": "{count, plural, =1{1 device} other{{count} devices}} · Pay by {date}",
+  "@paymentDueMeta": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "payNow": "Pay now",
+  "accountLocked": "Account locked",
+  "accountLockedBody": "{amount} was due on {date}. Pay to unlock your shops.",
+  "@accountLockedBody": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "payAmountNow": "Pay {amount} now",
+  "@payAmountNow": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "device": "Device",
+  "alarm": "Alarm",
+  "active": "Active",
+  "inactive": "Inactive",
+  "on": "On",
+  "off": "Off",
+  "status": "Status",
+  "online": "Online",
+  "offline": "Offline",
+  "simNumber": "SIM number",
+  "lastSeen": "Last seen",
+  "firstSeen": "First seen {date}",
+  "@firstSeen": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "editShop": "Edit shop",
+  "shopUpdated": "Shop updated",
+  "shopNotFound": "This shop is no longer available.",
+  "addDevice": "Add Device",
+  "addDeviceInfo": "Enter the IMEI printed on your device box. We link it to your dealer automatically.",
+  "shopName": "Shop name",
+  "shopNameHint": "e.g. Rain Electronics",
+  "shopAddress": "Shop address",
+  "shopAddressHint": "Area, city",
+  "deviceImei": "Device IMEI",
+  "imeiHint": "15-digit IMEI number",
+  "imeiHelper": "Dial *#06# on the device or check the box label.",
+  "deviceAdded": "{name} is now protected",
+  "@deviceAdded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "scanImei": "Scan IMEI barcode",
+  "scanHint": "Point the camera at the IMEI barcode on the device box.",
+  "cameraUnavailable": "Camera is not available. Please type the IMEI instead.",
+  "activitySubtitle": "Alerts, billing and device updates",
+  "filterAll": "All",
+  "filterAlerts": "Alerts",
+  "filterBilling": "Billing",
+  "filterDevices": "Devices",
+  "today": "Today",
+  "yesterday": "Yesterday",
+  "earlier": "Earlier",
+  "noActivity": "Nothing here yet",
+  "actPaymentDueTitle": "Payment due",
+  "actPaymentDueBody": "{amount} for {count, plural, =1{1 device} other{{count} devices}} is due on {date}. Pay to keep your shops protected.",
+  "@actPaymentDueBody": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "actAlarmTitle": "Alarm triggered",
+  "actAlarmBody": "{shop} · Motion detected at the front door.",
+  "@actAlarmBody": {
+    "placeholders": {
+      "shop": {
+        "type": "String"
+      }
+    }
+  },
+  "actAlertsOffTitle": "Alerts turned off",
+  "actAlertsOffBody": "{shop} · You turned alerts off.",
+  "@actAlertsOffBody": {
+    "placeholders": {
+      "shop": {
+        "type": "String"
+      }
+    }
+  },
+  "actAlertsOnTitle": "Alerts turned on",
+  "actAlertsOnBody": "{shop} · You turned alerts on.",
+  "@actAlertsOnBody": {
+    "placeholders": {
+      "shop": {
+        "type": "String"
+      }
+    }
+  },
+  "actPaymentReceivedTitle": "Payment received",
+  "actPaymentReceivedBody": "{amount} paid via {method} for {month}.",
+  "@actPaymentReceivedBody": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "method": {
+        "type": "String"
+      },
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "actDeviceOnlineTitle": "Device back online",
+  "actDeviceOnlineBody": "{shop} is online again.",
+  "@actDeviceOnlineBody": {
+    "placeholders": {
+      "shop": {
+        "type": "String"
+      }
+    }
+  },
+  "actDeviceAddedTitle": "Device added",
+  "actDeviceAddedBody": "{shop} is now protected.",
+  "@actDeviceAddedBody": {
+    "placeholders": {
+      "shop": {
+        "type": "String"
+      }
+    }
+  },
+  "statShops": "Shops",
+  "memberSince": "Member since",
+  "sectionAccount": "Account",
+  "myShopsDevices": "My Shops & Devices",
+  "billing": "Billing",
+  "amountDue": "{amount} due",
+  "@amountDue": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "allPaid": "All paid",
+  "sectionPreferences": "Preferences",
+  "language": "Language",
+  "sectionSupport": "Support",
+  "helpSupport": "Help & Support",
+  "aboutMaktro": "About Maktro",
+  "logOut": "Log out",
+  "logOutConfirmTitle": "Log out?",
+  "logOutConfirmBody": "You will need your phone number and password to sign in again.",
+  "shopOwner": "Shop owner",
+  "phone": "Phone",
+  "customerSince": "Customer since",
+  "shopsAndDevices": "Shops & devices",
+  "devicesCount": "{count, plural, =1{1 device} other{{count} devices}}",
+  "@devicesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "imei": "IMEI",
+  "installed": "Installed",
+  "chooseLanguage": "Choose the language of the app",
+  "languageDefault": "Default",
+  "languageBengali": "Bengali",
+  "languageChinese": "Chinese",
+  "languageNote": "Language changes apply instantly across the app.",
+  "howCanWeHelp": "How can we help?",
+  "helpSubtitle": "Send us a message and our team will reply here.",
+  "newTicket": "New ticket",
+  "myTickets": "My tickets",
+  "ticketsCount": "{count, plural, =1{1 ticket} other{{count} tickets}}",
+  "@ticketsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ticketResponse": "Response: {text}",
+  "@ticketResponse": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "waitingForResponse": "Waiting for a response",
+  "statusAnswered": "Answered",
+  "statusOpen": "Open",
+  "noTickets": "You have no tickets yet.",
+  "newTicketTitle": "New Ticket",
+  "problemTitle": "Problem title",
+  "problemTitleHint": "e.g. Alarm not responding",
+  "description": "Description",
+  "descriptionHint": "Tell us what happened…",
+  "enterNumberHint": "Enter your number...",
+  "callbackHelper": "Our team will call you on this number.",
+  "attachment": "Attachment",
+  "addPhotoOrFile": "Add photo or file",
+  "attachmentHint": "PNG, JPG or PDF · up to 5 MB",
+  "removeAttachment": "Remove attachment",
+  "submitTicket": "Submit ticket",
+  "replyNote": "We usually reply within a few hours.",
+  "ticketSubmitted": "Ticket {id} submitted",
+  "@ticketSubmitted": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "yourProblem": "Your problem",
+  "supportCompany": "Y Secure Ltd.",
+  "respondedAt": "Responded · {date}",
+  "@respondedAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "awaitingReply": "Our team has your ticket and will reply here soon.",
+  "stillNeedHelp": "Still need help? You can send a new ticket.",
+  "dueInDays": "{count, plural, =0{Due today} =1{Due tomorrow} other{Due in {count} days}}",
+  "@dueInDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "overdue": "Overdue",
+  "billBreakdown": "{count, plural, =1{1 device} other{{count} devices}} × {fee} · Pay by {date}",
+  "@billBreakdown": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "fee": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentHistory": "Payment history",
+  "monthsCount": "{count, plural, =1{1 month} other{{count} months}}",
+  "@monthsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "paidVia": "Paid via {method}",
+  "@paidVia": {
+    "placeholders": {
+      "method": {
+        "type": "String"
+      }
+    }
+  },
+  "paid": "Paid",
+  "methodBkash": "bKash",
+  "methodNagad": "Nagad",
+  "methodCash": "Cash",
+  "choosePaymentMethod": "Choose payment method",
+  "payAmount": "Pay {amount}",
+  "@payAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentSuccess": "Payment of {amount} received. Thank you!",
+  "@paymentSuccess": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "allPaidTitle": "You're all paid up",
+  "allPaidBody": "Your next bill will appear here.",
+  "noPayments": "No payments yet",
+  "appFullName": "Maktro Shop Security",
+  "version": "Version {version}",
+  "@version": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "aboutAppTitle": "About the app",
+  "aboutAppBody": "Control your shop alarms, see device status and pay your monthly bill, all from one place.",
+  "privacy": "Privacy",
+  "privacyBody": "Your shop and device details are only visible to you and the Maktro support team.",
+  "needHelp": "Need help?",
+  "needHelpBody": "Open Help & Support from your Profile. We reply every day, 9 AM to 9 PM.",
+  "errorConnectionTimeout": "The connection timed out. Please try again.",
+  "errorSendTimeout": "Sending the request took too long. Please try again.",
+  "errorReceiveTimeout": "The server took too long to respond. Please try again.",
+  "errorBadCertificate": "The server's security certificate is not trusted.",
+  "errorBadResponse": "Unexpected server response (code {statusCode}).",
+  "@errorBadResponse": {
+    "placeholders": {
+      "statusCode": {
+        "type": "String"
+      }
+    }
+  },
+  "errorUnauthorized": "Your session has expired. Please sign in again.",
+  "errorForbidden": "You don't have permission to do this.",
+  "errorNotFound": "The requested resource was not found.",
+  "errorServer": "Something went wrong on the server. Please try later.",
+  "errorCancelled": "The request was cancelled.",
+  "errorNoConnection": "No internet connection. Check your network and try again.",
+  "errorParsing": "We couldn't read the server's response.",
+  "errorUnknown": "Something went wrong. Please try again.",
+  "loginPhone": "Phone",
+  "loginEmail": "Email",
+  "emailAddress": "Email address",
+  "shopsHaveDues": "{count, plural, =1{1 shop has dues} other{{count} shops have dues}}",
+  "@shopsHaveDues": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "shopsProtectedCount": "{count, plural, =0{No shop protected} =1{1 shop protected} other{{count} shops protected}}",
+  "@shopsProtectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "shopOff": "Off",
+  "amountLeft": "{amount} due",
+  "@amountLeft": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "payShort": "Pay",
+  "shopOffTitle": "This shop is off now",
+  "shopOffBody": "Pay {amount} and the shop turns back on right away.",
+  "@shopOffBody": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "payAndTurnOn": "Pay {amount}, turn on",
+  "@payAndTurnOn": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "shopTurnedOn": "{name} is on again",
+  "@shopTurnedOn": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "alarmSchedule": "Alarm schedule",
+  "scheduleShort": "ON {on} · OFF {off}",
+  "@scheduleShort": {
+    "placeholders": {
+      "on": {
+        "type": "String"
+      },
+      "off": {
+        "type": "String"
+      }
+    }
+  },
+  "scheduleOnOnly": "ON {on}",
+  "@scheduleOnOnly": {
+    "placeholders": {
+      "on": {
+        "type": "String"
+      }
+    }
+  },
+  "scheduleOffOnly": "OFF {off}",
+  "@scheduleOffOnly": {
+    "placeholders": {
+      "off": {
+        "type": "String"
+      }
+    }
+  },
+  "scheduleNotSet": "Turn the alarm ON and OFF by itself",
+  "chipOn": "On",
+  "chipOff": "Off",
+  "chipAuto": "Auto",
+  "chipNew": "New",
+  "shopSettings": "Shop settings",
+  "shopInfo": "Shop info",
+  "shopInfoSubtitle": "Name and location of your shop",
+  "addressLabel": "Address",
+  "alarmCallNumbers": "Alarm call numbers",
+  "alarmCallSubtitle": "We call all of these if someone enters",
+  "numbersCount": "{count} of {max}",
+  "@numbersCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "loginNumber": "Login number",
+  "simN": "SIM {n}",
+  "@simN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "primary": "Primary",
+  "addAnotherNumber": "Add another number",
+  "addNumberTitle": "Add a call number",
+  "add": "Add",
+  "removeNumber": "Remove number",
+  "numberAlreadyAdded": "This number is already added",
+  "callNumbersNote": "If someone enters the shop, we call all these numbers. If one phone is off, we still call the others.",
+  "saveChanges": "Save changes",
+  "settingsSaved": "Shop settings saved",
+  "rightNow": "Right now",
+  "alarmIsOn": "Alarm is ON",
+  "alarmIsOff": "Alarm is OFF",
+  "turnsOffIn": "Turns OFF at {time} · in {left}",
+  "@turnsOffIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "left": {
+        "type": "String"
+      }
+    }
+  },
+  "turnsOnIn": "Turns ON at {time} · in {left}",
+  "@turnsOnIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "left": {
+        "type": "String"
+      }
+    }
+  },
+  "durationHm": "{h} h {m} m",
+  "@durationHm": {
+    "placeholders": {
+      "h": {
+        "type": "int"
+      },
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "durationM": "{m} m",
+  "@durationM": {
+    "placeholders": {
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "noUpcomingChange": "No change coming up",
+  "pausedByHand": "Paused · you control the alarm by hand",
+  "useSchedule": "Use schedule",
+  "useScheduleOn": "Alarm turns ON/OFF by itself",
+  "useSchedulePaused": "Paused · alarm works normally",
+  "pausedInfo": "While schedule is OFF, your alarm works as normal. Switch it ON/OFF by hand from the shop page.",
+  "yourDay": "Your day",
+  "alarmOnLabel": "Alarm ON",
+  "alarmOffLabel": "Alarm OFF",
+  "mySchedules": "My schedules",
+  "schedulesCount": "{count, plural, =1{1 schedule} other{{count} schedules}}",
+  "@schedulesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "everyDay": "Every day",
+  "addSchedule": "Add schedule",
+  "nightGuard": "Night guard",
+  "scheduleN": "Schedule {n}",
+  "@scheduleN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "noScheduleTitle": "No schedule yet",
+  "noScheduleBody": "Set a time and your alarm will turn ON and OFF by itself. You do not need to remember.",
+  "noScheduleHint": "Set a time and the alarm turns ON and OFF by itself.",
+  "example": "Example",
+  "createFirstSchedule": "Create my first schedule",
+  "howScheduleWorks": "How schedule works",
+  "alarmOnDesc": "Your shop is guarded. If someone enters, the alarm rings and you get an alert.",
+  "alarmOffDesc": "The alarm stays quiet. You will NOT get any alert.",
+  "goodForNight": "Good for: night, when your shop is closed",
+  "goodForDay": "Good for: daytime, when you are in the shop",
+  "shopClosesAt": "{time} · Shop closes",
+  "@shopClosesAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "shopOpensAt": "{time} · Shop opens",
+  "@shopOpensAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "turnsOnByItself": "Alarm turns ON by itself",
+  "turnsOffByItself": "Alarm turns OFF by itself",
+  "manualTip": "You can still switch the alarm by hand at any time.",
+  "setUpSchedule": "Set up my schedule",
+  "newSchedule": "New schedule",
+  "editSchedule": "Edit schedule",
+  "turnOnAt": "Turn the alarm ON at",
+  "turnOffAt": "Turn the alarm OFF at",
+  "change": "Change",
+  "repeatOn": "Repeat on",
+  "dayInitials": "S S M T W T F",
+  "summaryBoth": "{days}: alarm ON at {on}, OFF at {off}.",
+  "@summaryBoth": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      },
+      "on": {
+        "type": "String"
+      },
+      "off": {
+        "type": "String"
+      }
+    }
+  },
+  "summaryOnOnly": "{days}: alarm ON at {on}.",
+  "@summaryOnOnly": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      },
+      "on": {
+        "type": "String"
+      }
+    }
+  },
+  "summaryOffOnly": "{days}: alarm OFF at {off}.",
+  "@summaryOffOnly": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      },
+      "off": {
+        "type": "String"
+      }
+    }
+  },
+  "chooseDayAndTime": "Choose at least one day and one time",
+  "saveSchedule": "Save schedule",
+  "deleteSchedule": "Delete schedule",
+  "deleteScheduleBody": "The alarm will no longer switch by itself at these times.",
+  "alarmTurnsOnAt": "Alarm turns ON at",
+  "alarmTurnsOffAt": "Alarm turns OFF at",
+  "nightShopClosed": "Night · Shop is closed",
+  "dayShopOpen": "Day · Shop is open",
+  "setTime": "Set time",
+  "offDaytimeTitle": "Alarm will be OFF in the daytime",
+  "offWindowBody": "From {from} to {to} your alarm stays OFF. You will NOT get any alert in this time.",
+  "@offWindowBody": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "goBack": "Go back",
+  "yesSave": "Yes, save",
+  "scheduleSaved": "Schedule saved",
+  "worksEveryDay": "Your alarm will work by itself every day.",
+  "worksOnDays": "Your alarm will work by itself on the days you chose.",
+  "everyNightGuarded": "Every night, your shop is guarded",
+  "everyMorningQuiet": "Every morning, alarm stays quiet",
+  "nextSwitch": "Next: Alarm turns {state} {day} at {time}",
+  "@nextSwitch": {
+    "placeholders": {
+      "state": {
+        "type": "String"
+      },
+      "day": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "stateOn": "ON",
+  "stateOff": "OFF",
+  "todayLower": "today",
+  "tomorrowLower": "tomorrow",
+  "done": "Done",
+  "changeLanguageLabel": "Change language"
+}

@@ -1,0 +1,20 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="428" height="330" viewBox="0 0 428 330" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Hero">
+<g clip-path="url(#clip0_0_23)">
+<path d="M0 0H428V286C428 310.301 408.301 330 384 330H44C19.6995 330 0 310.301 0 286V0Z" fill="url(#paint0_linear_0_23)"/>
+<circle id="Ellipse" opacity="0.12" cx="375" cy="35" r="85" fill="white"/>
+<circle id="Ellipse_2" opacity="0.1" cx="40" cy="230" r="80" fill="white"/>
+<circle id="Ellipse_3" opacity="0.1" cx="365" cy="225" r="35" fill="white"/>
+<circle id="Ellipse_4" opacity="0.12" cx="83" cy="109" r="23" fill="white"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_23" x1="-61.1429" y1="47.1429" x2="166.821" y2="342.805" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D8184C"/>
+<stop offset="1" stop-color="#770A26"/>
+</linearGradient>
+<clipPath id="clip0_0_23">
+<path d="M0 0H428V286C428 310.301 408.301 330 384 330H44C19.6995 330 0 310.301 0 286V0Z" fill="white"/>
+</clipPath>
+</defs>
+</svg>
