@@ -56,7 +56,13 @@ class ShopDetailsScreen extends StatelessWidget {
                 trailing: CircleIconButton(
                   semanticLabel: l10n.shopSettings,
                   onTap: () => context.push(Routes.shopSettings(shop.id)),
-                  icon: const AppSvg(AppIcons.settings, box: 22),
+                  icon: const AppSvg(AppIcons.settings, box: 24),
+                  // icon: Image.asset(
+                  //   AppIcons.editSquare,
+                  //   width: 22,
+                  //   height: 22,
+                  //   filterQuality: FilterQuality.high,
+                  // ),
                 ),
               ),
               if (locked)

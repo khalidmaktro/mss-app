@@ -15,7 +15,6 @@ abstract final class AppIcons {
   static const String billRing160 = '$_p/bill_ring_160.svg';
   static const String billRing110 = '$_p/bill_ring_110.svg';
   static const String authHero = '$_p/auth_hero.svg';
-
   // Navigation
   static const String navHome = '$_p/nav_home.svg';
   static const String navHomeActive = '$_p/nav_home_active.svg';
@@ -23,7 +22,6 @@ abstract final class AppIcons {
   static const String navActivityActive = '$_p/nav_activity_active.svg';
   static const String navProfile = '$_p/nav_profile.svg';
   static const String navProfileActive = '$_p/nav_profile_active.svg';
-
   // General
   static const String arrowLeft = '$_p/ic_arrow_left.svg';
   static const String back = '$_p/ic_back.svg';
@@ -46,7 +44,6 @@ abstract final class AppIcons {
   static const String logoutRed = '$_p/ic_logout_red.svg';
   static const String eyeClosed = '$_p/ic_eye_closed.svg';
   static const String userPlusRed = '$_p/ic_user_plus_red.svg';
-
   // Shields & locks
   static const String shieldCheck = '$_p/ic_shield_check.svg';
   static const String shieldCheck22 = '$_p/ic_shield_check_22.svg';
@@ -54,7 +51,6 @@ abstract final class AppIcons {
   static const String shieldRed = '$_p/ic_shield_red.svg';
   static const String lockWhite = '$_p/ic_lock_white.svg';
   static const String lockPurple24 = '$_p/ic_lock_purple_24.svg';
-
   // Stats & devices
   static const String router = '$_p/ic_router.svg';
   static const String routerGreen = '$_p/ic_router_green.svg';
@@ -68,14 +64,12 @@ abstract final class AppIcons {
   static const String powerGreen20 = '$_p/ic_power_green_20.svg';
   static const String phoneBlue = '$_p/ic_phone_blue.svg';
   static const String clockPurple = '$_p/ic_clock_purple.svg';
-
   // Shops
   static const String shopBlue = '$_p/ic_shop_blue.svg';
   static const String shopOrange = '$_p/ic_shop_orange.svg';
   static const String shopBlue20 = '$_p/ic_shop_blue_20.svg';
   static const String shopWhite18 = '$_p/ic_shop_white_18.svg';
   static const String calendarWhite18 = '$_p/ic_calendar_white_18.svg';
-
   // Money
   static const String wallet = '$_p/ic_wallet.svg';
   static const String walletOrange = '$_p/ic_wallet_orange.svg';
@@ -83,7 +77,6 @@ abstract final class AppIcons {
   static const String walletRed22 = '$_p/ic_wallet_red_22.svg';
   static const String billGreen = '$_p/ic_bill_green.svg';
   static const String checkCircleGreen = '$_p/ic_check_circle_green.svg';
-
   // Activity & support
   static const String bellOff = '$_p/ic_bell_off.svg';
   static const String chatGreen = '$_p/ic_chat_green.svg';
@@ -95,7 +88,6 @@ abstract final class AppIcons {
   static const String infoBlue = '$_p/ic_info_blue.svg';
   static const String infoBlue24 = '$_p/ic_info_blue_24.svg';
   static const String infoPurple20 = '$_p/ic_info_purple_20.svg';
-
   // Form fields
   static const String fieldShop = '$_p/ic_field_shop.svg';
   static const String fieldMap = '$_p/ic_field_map.svg';
@@ -105,9 +97,10 @@ abstract final class AppIcons {
   static const String lockGrey = '$_p/ic_lock_grey.svg';
   static const String userGrey = '$_p/ic_user_grey.svg';
   static const String letterGrey = '$_p/ic_letter_grey.svg';
-
   // V2: shop settings, locking, schedules, sign-in
   static const String settings = '$_p/ic_settings.svg';
+  /// Raster (PNG) icon — render with Image.asset, not AppSvg.
+  static const String editSquare = '$_p/pen_new_square.png';
   static const String powerWhite = '$_p/ic_power_white.svg';
   static const String schedulePurple = '$_p/ic_schedule_purple.svg';
   static const String chevronRight18 = '$_p/ic_chevron_right_18.svg';
@@ -163,7 +156,6 @@ abstract final class AppIcons {
   static const String dayScene = '$_p/day_scene.svg';
   static const String successCheck120 = '$_p/success_check_120.svg';
 }
-
 abstract final class AppImages {
   static const String onboarding1 = 'assets/images/onboarding_1.png';
   static const String onboarding2 = 'assets/images/onboarding_2.png';
